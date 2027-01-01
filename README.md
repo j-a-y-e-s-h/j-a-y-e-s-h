@@ -50,6 +50,24 @@
 
 ---
 
+## Selected engineering work
+
+I build practical software for document processing, internal business workflows and AI-assisted developer tooling. These are selected examples of shipped products, documented prototypes and contributions under review.
+
+| Project | What it demonstrates | Evidence |
+|---|---|---|
+| **MarkItDown App** | PDF-to-Markdown, selective OCR, table reconstruction and BOQ validation, with FastAPI and React. | [Architecture and setup](https://github.com/j-a-y-e-s-h/markitdown-app) |
+| **MangaBar** | Cross-platform VS Code extension with a local engine, offline reading library and browser UI. | [Release and screenshots](https://github.com/j-a-y-e-s-h/mangabar/releases/tag/v0.2.5) |
+| **PLM ECO Control System** | Hackathon prototype for product versioning, BOMs, role-based approvals and audit trails (React, TypeScript, Node, PostgreSQL). | [Repository and demo](https://github.com/j-a-y-e-s-h/plm-eco-control-system) |
+| **SmoothQuotaBridge** | Windows automation, read-only local cache integration, synthetic test fixtures and CI. | [Source and test approach](https://github.com/j-a-y-e-s-h/SmoothQuotaBridge) |
+| **Code Reviewer Environment** | OpenEnv-compatible hackathon project for code-review agent tasks, deterministic grading and typed APIs. | [Documentation and interface](https://github.com/j-a-y-e-s-h/code-reviewer-env) |
+
+**Upstream contributions in review:** [OCA queue_job HTTP regression test fix](https://github.com/OCA/queue/pull/1057) and [Smooth stable AI-limit account identity](https://github.com/fursonek/smooth/pull/1703). These are submitted PRs, not merged contributions; both include reproduction or validation evidence. Developed with AI assistance.
+
+**Open to:** scoped remote Python/API work, document extraction and validation, ERP workflow tools, developer tooling, and suitable engineering roles.
+
+---
+
 ## `$ cat about.json`
 
 ```json
@@ -61,7 +79,7 @@
   "core_focus"   : ["Machine Learning", "Deep Learning", "NLP", "LLMs", "Data Science"],
   "philosophy"   : "Data tells the story. Models make the decisions. Code ships the product.",
   "currently"    : "LLMs · RAG Pipelines · MLOps · AWS SageMaker",
-  "projects"     : "All repos include full documentation, demo videos & setup guides 📚",
+  "projects"     : "Selected repositories include documentation, setup guides, and demos where available 📚",
   "open_to"      : ["ML / AI Roles", "Full-Stack Projects", "Odoo Dev", "Freelance", "Remote"]
 }
 ```
@@ -135,7 +153,7 @@
 
 ### 🔬 ML Projects
 
-> 📚 *Every project repo includes full documentation + demo video*
+> 📚 *Selected projects include documentation and demos where available*
 
 <div align="center">
 
@@ -270,8 +288,8 @@
 | ✅ | What I Bring |
 |----|-------------|
 | 🔁 | **End-to-end ownership** — I solve problems across the full stack, not just one layer |
-| 📚 | **Fully documented work** — every repo has a proper README, setup guide and demo video |
-| 🚀 | **Real shipped projects** — ML models · full-stack apps · Odoo modules, all production-ready |
+| 📚 | **Fully documented work** — selected repositories have READMEs, setup guides and demos where available |
+| 🚀 | **Real shipped projects** — ML prototypes · full-stack apps · Odoo modules; project maturity varies |
 | 🗣️ | **Clear communicator** — good code AND good documentation, always |
 | 📈 | **Fast learner** — currently shipping with LLMs · RAG · MLOps |
 | 🌐 | **Remote-friendly** — collaborative, responsive within 24 hours |
